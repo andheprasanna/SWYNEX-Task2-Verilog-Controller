@@ -1,0 +1,24 @@
+SWYNEX VLSI DESIGN INTERNSHIP — TASK 2: WRITE VERILOG
+Digital Controller (Simulated)
+
+Objective
+Implement a small synthesizable Verilog logic module using the supplied synthetic practice dataset and the preceding Task 1 logic specification.
+
+Design
+The controller has inputs clk, reset, enable, input_a, input_b and registered output output_y. At each rising edge of clk, synchronous active-high reset clears output_y. Otherwise output_y captures enable AND input_a AND input_b.
+
+Equation
+If reset=1: output_y(next)=0
+If reset=0: output_y(next)=enable · input_a · input_b
+
+Input data and result
+The supplied practice dataset contains 16 records and six fields. The calculated output matches the expected_output in all 16 records. The working copy preserves every original field and adds observed_output and comparison.
+
+Validation approach
+A normal valid vector is checked against the logic equation. Missing input and out-of-domain input value 2 are rejected before the RTL stage because the RTL ports are 1-bit signals. These are synthetic validation examples. See validation_results.csv.
+
+Important evidence note
+The CSV/reference-model results are not claimed as an HDL simulator run. Run digital_controller.v with digital_controller_tb.v in EDA Playground or Icarus Verilog, then save the simulator console screenshot/transcript. The testbench checks all 16 supplied vectors.
+
+Assumptions and limitations
+Reset is synchronous and active-high; output is registered. No clock frequency or reset pulse duration is provided, so neither is assumed. Inputs must be binary and present. Missing or invalid values must not be silently replaced with zero. This is a simulation-only educational task.

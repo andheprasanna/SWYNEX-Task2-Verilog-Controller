@@ -1,0 +1,17 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,comparison
+T01,0,0,0,0,0,0,MATCH
+T02,0,0,0,1,0,0,MATCH
+T03,0,0,1,0,0,0,MATCH
+T04,0,0,1,1,0,0,MATCH
+T05,0,1,0,0,0,0,MATCH
+T06,0,1,0,1,0,0,MATCH
+T07,0,1,1,0,0,0,MATCH
+T08,0,1,1,1,1,1,MATCH
+T09,1,0,0,0,0,0,MATCH
+T10,1,0,0,1,0,0,MATCH
+T11,1,0,1,0,0,0,MATCH
+T12,1,0,1,1,0,0,MATCH
+T13,1,1,0,0,0,0,MATCH
+T14,1,1,0,1,0,0,MATCH
+T15,1,1,1,0,0,0,MATCH
+T16,1,1,1,1,0,0,MATCH

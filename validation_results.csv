@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal valid input: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,Reference-model result: 0 & 1 & 1 & 1 = 1. Run the HDL testbench for simulator evidence.
+T02,Missing input_a value (synthetic missing-input example),REJECT,REJECT,PASS,Pre-RTL validation: required field is absent; reject row and do not substitute 0.
+T03,input_b=2 (synthetic constraint-violation example),REJECT,REJECT,PASS,"Pre-RTL validation: binary input constraint {0,1} violated; reject before 1-bit RTL."
